@@ -11,7 +11,8 @@
 ############
 # it's better to unpack these files and commit the raw source
 # git has its own built in compression methods
-*.7z
+*.7z gp update / force
+
 *.dmg
 *.gz
 *.iso
@@ -30,7 +31,7 @@
 ######################
 .DS_Store
 .DS_Store?
-._*
+._* yes, all
 .Spotlight-V100
 .Trashes
 ehthumbs.db
